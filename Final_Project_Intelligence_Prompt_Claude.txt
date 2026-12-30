@@ -925,3 +925,55 @@ The task is successful when I can independently:
 Begin with complete codebase discovery and inventory, then systematically execute the analysis phases.
 
 Do not stop at a high-level summary. Build a comprehensive, evidence-grounded technical intelligence and personal mastery system.
+
+
+MSIG Nov 2025 – Present
+AI Engineering & Architecture, Commercial Insurance
+Multi-Agent Insurance Workflow Platform
+• Architected a Python and FastAPI assistant that coordinates 7 specialist agents across 15 underwriting
+workflows using the Agent-to-Agent (A2A) protocol. Delivered source-linked findings in Microsoft Teams
+and a web workbench in English, French, and Japanese.
+• Fine-tuned a small language model (SLM) for intent routing. Cut latency by 87% (4.5 to 0.6 seconds) and
+classified all 10 benchmark intents correctly.
+• Built 23 read-only Model Context Protocol (MCP) tools that let agents retrieve account, broker, and loss
+histories from Azure SQL and Microsoft Fabric without handling database credentials.
+• Deployed 16 services to production on Azure Container Apps. Combined 2,900+ automated tests with an
+LLM judge that checked answers against live source data.
+Document Extraction & Document Intelligence (DEDI)
+• Built an event-driven pipeline using Azure Service Bus, Laserfiche, and Azure AI to extract underwriting data
+from PDFs, emails, and spreadsheets across Property, Cyber, Financial Lines, and Marine insurance.
+• Fine-tuned Ministral 3B in Azure AI Foundry to route submissions by line of business and document type.
+The model achieved 93.8% document-type accuracy across 129 documents.
+• Combined structured lookups with PostgreSQL full-text search and pgvector similarity search. Built a
+TypeScript viewer so underwriters could verify each result against the original PDF passage or Excel cell.
+Spec-Driven Agentic Delivery Platform
+• Led delivery of an 8-agent platform that turns product requests into specifications, tested code, and draft
+GitHub pull requests. Deployed it to internal development and R&D environments.
+• Paired Claude coding agents with independent OpenAI Codex reviewers. Required human approval of both
+the plan and final change, and verified file and line citations before blocking a release.
+• Built a Python execution engine with a PostgreSQL state machine and transactional outbox so interrupted
+workflows can resume without duplicating commits.
+PROFESSIONAL EXPERIENCE (CONTINUED)
+PayPal Aug 2024 – Nov 2025
+Machine Learning & AI Engineering, Fraud Detection
+AIMS Fraud Detection & Triage
+• Led design and development of an agentic AI fraud detection system (AIMS) using LLM based multi agent
+orchestration on OpenAI Agents SDK, anomaly detection, and tool augmented reasoning to autonomously
+monitor, detect, and triage fraud incidents across unlabeled real time transaction traffic, achieving 85% F1
+score and 10 day early detection ahead of traditional escalation on a $40M+ PO fraud incident.
+• Engineered 4 domain specialized LLM sub agents (research retrieval, data segmentation, feature catalog
+exploration, SQL generation) leveraging RAG, agentic tool use, and structured output parsing to
+autonomously navigate large scale internal knowledge bases (Confluence, BigQuery, Solution Catalog) and
+synthesize end to end detection algorithms.
+• Orchestrated an agentic algorithm design pipeline with an orchestrator backtest feedback loop that
+autonomously generates, validates, and iterates on anomaly detection packages (SQL & Python),
+incorporating multi stage back- testing against historical baselines and known fraud incidents with 3 tier
+automated feedback.
+• Developed a two stage LLM enhanced alert clustering and unification pipeline using multi dimensional
+similarity scoring (temporal, behavioral) and suppression logic to reduce raw alert volume through
+deduplication, generate prioritized case level reports with severity scoring (P0–P5), and route actionable fraud
+cases to response teams.
+• Designed detection algorithms across 4 fraud MO paradigms credential stuffing/ATO, synthetic account
+creation, merchant price manipulation, SMS toll fraud spanning distinct attack surfaces, requiring custom
+feature engineering, time series anomaly detection, and MO specific segmentation strategies on Time Tunnel
+transaction data.
